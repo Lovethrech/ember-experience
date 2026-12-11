@@ -1,0 +1,4 @@
+<template>
+    <p id="eyebrow">A DIFFERENT KIND OF HOSPITALITY
+    </p>
+</template>

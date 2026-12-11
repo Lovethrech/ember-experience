@@ -1,0 +1,3 @@
+<template>
+    .primary-button
+</template>

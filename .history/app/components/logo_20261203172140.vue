@@ -1,0 +1,7 @@
+<template>
+    <div class="logo" id="header-logo">
+        EMBER
+    </div>
+</template>
+
+<sty

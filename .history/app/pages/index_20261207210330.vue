@@ -1,0 +1,18 @@
+<script setup>
+useHead({
+    title: "Ember Experience | Home"
+})
+</script>
+
+<template>
+    <main id="home">
+        main
+        <Header/>
+    </main>
+</template>
+
+<style scoped>
+#home{
+    padding:2vh 8vw;
+}
+</style>
